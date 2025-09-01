@@ -1,0 +1,248 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.main
+{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    position: relative;
+    background-color: lightgray;
+}
+
+.side-bar
+{
+    height: 100vh;
+    width: 5%;
+    background-color: #16181f;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo
+{
+    padding: 20px;
+    display: flex;
+    overflow: hidden;
+    /* background-color: blue; */
+}
+
+.logo-img
+{
+    height: 30px;
+}
+
+.nav-bar
+{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: red; */
+}
+
+.icon-links
+{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+    list-style-type: none;
+}
+
+.side-icons
+{
+    color: lightgrey;
+    padding: 8px 0px;
+}
+
+.side-icons:hover
+{
+    transform: scale(1.1);
+    color: white;
+    cursor: pointer;
+}
+
+/* banner design */
+
+.main-page
+{
+    width: 95%;
+    display: flex;
+    margin-left: 5%;
+    flex-direction: column;
+    position: relative;
+    background-color: red;
+}
+
+.banner-page
+{
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    position: fixed;
+    justify-content: flex-end;
+    background-color: blue;
+}
+
+.banner-overlay1
+{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background: linear-gradient(to right,#16181f 20%,transparent,transparent);
+
+}
+
+.banner-overlay2
+{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background: linear-gradient(to top,#16181f 3%,transparent,transparent);
+}
+.banner-img
+{
+    height: 100%;
+    width: 85%;
+    background-color: yellow;
+}
+
+.flash-image
+{
+    height: 100%;
+    width: 100%;
+}
+
+.movie-detail
+{
+    height: 200vh;
+    width: 100%;
+    position: absolute;
+    margin-top: 40vh;
+    /* background-color: #16181f; */
+}
+
+
+.detail
+{
+    /* height: 40vh; */
+    width: 30%;
+    padding: 10px;
+    color: white;
+    /* background-color: yellow; */
+}
+
+.title-detail
+{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    /* background-color: red; */
+}
+
+
+.banner-title
+{
+    height: 100px;
+    width: 100%;
+    /* background-color: green; */
+}
+
+
+.season-detail
+{
+    /* background-color: blue; */
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+    column-gap: 10px;
+    color: white;
+    font-family: 'Calibri';
+}
+
+.h-light
+{
+    height: 20px;
+    width: 60px;
+    border-radius: 5px;
+    font-family: 'Segoe UI';
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: gray;
+}
+
+.dot
+{
+    height: 2px;
+    width: 2px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.storyline
+{
+    font-family: 'calibri';
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.tag
+{
+    font-family: 'calibri';
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.call-to-actions
+{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+    /* background-color: red; */
+}
+
+.cta-big
+{
+    padding: 15px 90px;
+    border: none;
+    border-radius: 5px;
+    transition: .5s;
+    cursor: pointer;
+    color: white;
+    background-color: lightslategray;
+}
+
+.cta-small
+{
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    transition: .5s;
+    cursor: pointer;
+    color: white;
+    background-color: lightslategray;
+}
+
+.cta-big:hover,.cta-small:hover
+{
+    transform: scale(1.03);
+}
+
+
+
+
